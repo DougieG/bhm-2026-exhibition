@@ -1,0 +1,437 @@
+/* ============================================
+   Black History Month 2026 Virtual Exhibition
+   Global Styles
+   ============================================ */
+
+:root {
+  --color-terracotta: #b97a56;
+  --color-earth: #d4a574;
+  --color-sand: #f5f0e6;
+  --color-dark: #2c2c2c;
+  --color-accent: #d4a5a5;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-body);
+  background-color: var(--color-sand);
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* ============================================
+   Canvas Container
+   ============================================ */
+#canvas-container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#canvas-container canvas {
+  display: block;
+}
+
+/* ============================================
+   Loading Overlay
+   ============================================ */
+#loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--color-earth) 0%, var(--color-terracotta) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: opacity 0.5s ease;
+}
+
+.loading-content {
+  text-align: center;
+  color: white;
+}
+
+.loading-content h1 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.loading-content p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+.loading-bar {
+  width: 200px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+  margin: 0 auto 1rem;
+  overflow: hidden;
+}
+
+.loading-progress {
+  height: 100%;
+  background: white;
+  border-radius: 2px;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+#loading-text {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* ============================================
+   UI Overlay
+   ============================================ */
+#ui-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 100;
+}
+
+/* ============================================
+   Navigation
+   ============================================ */
+#room-nav {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 50px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  pointer-events: auto;
+  backdrop-filter: blur(10px);
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: transparent;
+  color: var(--color-dark);
+}
+
+.nav-btn:hover {
+  background: var(--color-sand);
+}
+
+.nav-btn.active {
+  background: var(--color-terracotta);
+  color: white;
+}
+
+.nav-btn.hub-btn {
+  font-weight: 600;
+}
+
+/* ============================================
+   Info Panel
+   ============================================ */
+#info-panel {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 320px;
+  max-height: calc(100vh - 120px);
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  pointer-events: auto;
+  opacity: 0;
+  transform: translateX(20px);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+#info-panel.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.info-content {
+  padding: 20px;
+  position: relative;
+}
+
+.info-content h2 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--color-dark);
+  margin-bottom: 12px;
+  padding-right: 30px;
+  line-height: 1.4;
+}
+
+.info-content p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.info-content em {
+  color: #777;
+  font-style: italic;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: var(--color-sand);
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background: var(--color-terracotta);
+  color: white;
+}
+
+/* ============================================
+   VR Button Override
+   ============================================ */
+#VRButton {
+  position: absolute !important;
+  bottom: 100px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  #room-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: calc(100% - 40px);
+    border-radius: 20px;
+  }
+
+  .nav-btn {
+    padding: 6px 12px;
+    font-size: 0.75rem;
+  }
+
+  #info-panel {
+    width: calc(100% - 40px);
+    right: 20px;
+    left: 20px;
+  }
+
+  .loading-content h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* ============================================
+   Scrollbar Styling
+   ============================================ */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-sand);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-terracotta);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-earth);
+}
+
+/* ============================================
+   CLO-SET 3D Viewer Modal
+   ============================================ */
+.closet-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.closet-modal.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.closet-modal-content {
+  background: white;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow: hidden;
+  position: relative;
+  transform: scale(0.9);
+  transition: transform 0.3s ease;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.closet-modal.visible .closet-modal-content {
+  transform: scale(1);
+}
+
+.closet-close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: var(--color-sand);
+  border-radius: 50%;
+  font-size: 1.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  transition: all 0.2s ease;
+  z-index: 10;
+  line-height: 1;
+}
+
+.closet-close-btn:hover {
+  background: var(--color-terracotta);
+  color: white;
+}
+
+#closet-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--color-dark);
+  padding: 20px 60px 15px 25px;
+  border-bottom: 1px solid #eee;
+  line-height: 1.4;
+}
+
+#closet-viewer {
+  width: 100%;
+  background: #f5f5f5;
+  min-height: 400px;
+}
+
+#closet-viewer iframe {
+  display: block;
+  width: 100%;
+  height: 500px;
+  border: none;
+}
+
+#closet-info {
+  padding: 20px 25px;
+  background: #fafafa;
+  border-top: 1px solid #eee;
+}
+
+#closet-info p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+#closet-info p:last-child {
+  margin-bottom: 0;
+}
+
+#closet-info strong {
+  color: var(--color-dark);
+}
+
+#closet-info em {
+  color: #777;
+  font-style: italic;
+}
+
+/* Responsive CLO-SET modal */
+@media (max-width: 768px) {
+  .closet-modal-content {
+    width: 95%;
+    max-height: 95vh;
+    border-radius: 12px;
+  }
+
+  #closet-title {
+    font-size: 1.1rem;
+    padding: 15px 50px 12px 20px;
+  }
+
+  #closet-viewer iframe {
+    height: 350px;
+  }
+
+  #closet-info {
+    padding: 15px 20px;
+  }
+
+  .closet-close-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1.5rem;
+    top: 10px;
+    right: 10px;
+  }
+}

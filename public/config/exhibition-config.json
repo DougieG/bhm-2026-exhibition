@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "savedAt": "2025-12-02T21:00:00.000Z",
+  "exhibition": {
+    "title": "Black History Month 2026",
+    "visibility": "public",
+    "startDate": "2026-02-01",
+    "endDate": "2026-02-28"
+  },
+  "spawnPoint": {
+    "x": 0,
+    "y": 1.6,
+    "z": 0
+  },
+  "objects": []
+}

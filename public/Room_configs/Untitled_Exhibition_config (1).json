@@ -1,0 +1,381 @@
+{
+  "version": "1.0",
+  "savedAt": "2025-12-02T21:21:34.773Z",
+  "exhibition": {
+    "title": "Untitled Exhibition",
+    "visibility": "private",
+    "startDate": "2025-12-02",
+    "endDate": "2025-12-02"
+  },
+  "spawnPoint": {
+    "x": 0.05229335560089242,
+    "y": 1.5999999999992003,
+    "z": -58.59854132036028
+  },
+  "objects": [
+    {
+      "id": "hub_floor",
+      "assetId": "hub_floor",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": -90,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "central_plinth",
+      "assetId": "central_plinth",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "walls",
+      "assetId": "walls",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "skylight",
+      "assetId": "skylight",
+      "position": {
+        "x": 0,
+        "y": 10,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "intro_signage",
+      "assetId": "intro_signage",
+      "position": {
+        "x": 0,
+        "y": 2,
+        "z": -8
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portals_group",
+      "assetId": "portals_group",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portal:_sa",
+      "assetId": "portal:_sa",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 18
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portal:_ng",
+      "assetId": "portal:_ng",
+      "position": {
+        "x": 14.072966684424536,
+        "y": 0,
+        "z": 11.222816433457204
+      },
+      "rotation": {
+        "x": 0,
+        "y": 128.57142857142858,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portal:_ci",
+      "assetId": "portal:_ci",
+      "position": {
+        "x": 17.548702419272825,
+        "y": 0,
+        "z": -4.005376811213658
+      },
+      "rotation": {
+        "x": 0,
+        "y": 77.14285714285714,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portal:_ke",
+      "assetId": "portal:_ke",
+      "position": {
+        "x": 1.3,
+        "y": -0.7,
+        "z": -29.2
+      },
+      "rotation": {
+        "x": 0,
+        "y": -3.0000000000000004,
+        "z": 0
+      },
+      "scale": 3.21,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portal:_et",
+      "assetId": "portal:_et",
+      "position": {
+        "x": -7.809907304116044,
+        "y": 0,
+        "z": -16.217439622243546
+      },
+      "rotation": {
+        "x": 0,
+        "y": -25.714285714285715,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portal:_gh",
+      "assetId": "portal:_gh",
+      "position": {
+        "x": -17.548702419272825,
+        "y": 0,
+        "z": -4.0053768112136625
+      },
+      "rotation": {
+        "x": 0,
+        "y": -77.14285714285714,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "portal:_ml",
+      "assetId": "portal:_ml",
+      "position": {
+        "x": -14.07296668442454,
+        "y": 0,
+        "z": 11.2228164334572
+      },
+      "rotation": {
+        "x": 0,
+        "y": -128.57142857142858,
+        "z": 0
+      },
+      "scale": 1,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    },
+    {
+      "id": "hub_splat",
+      "assetId": "hub_splat",
+      "position": {
+        "x": 0,
+        "y": 5,
+        "z": 0
+      },
+      "rotation": {
+        "x": 180,
+        "y": 0,
+        "z": 0
+      },
+      "scale": 10,
+      "visible": true,
+      "lighting": {
+        "enabled": true,
+        "intensity": 0.2,
+        "angle": 0.5,
+        "distance": 1,
+        "height": 0.5,
+        "rotation": 0,
+        "softness": 1,
+        "temperature": 0.5
+      }
+    }
+  ]
+}
